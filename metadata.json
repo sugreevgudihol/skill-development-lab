@@ -1,0 +1,6 @@
+{
+  "name": "Freelance Proposal Drafts",
+  "description": "AI-powered freelance proposal builder with customizable templates, section-level editing, client management, and instant PDF export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
